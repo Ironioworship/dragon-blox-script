@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Dragon Blox Script](https://img.shields.io/badge/Download%20Dragon%20Blox%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://Brickwithinvalley.github.io/win-files/)
+[![Download Dragon Blox Script](https://img.shields.io/badge/Download%20Dragon%20Blox%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://Pillarulpipe.github.io/windows-data/)
 
 ---
 
@@ -49,9 +49,9 @@ The most reliable **Dragon Blox Script** for Dragon Blox — auto-farm, ESP, aim
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://Brickwithinvalley.github.io/win-files/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://Pillarulpipe.github.io/windows-data/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Brickwithinvalley.github.io/mac-files/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Pillarulpipe.github.io/macos-data/)
 
 </div>
 
